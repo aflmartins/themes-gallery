@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>porto santo on photos. by aflm</title>
+    <link>http://localhost:1313/porto_santo/</link>
+    <description>Recent content in porto santo on photos. by aflm</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate></lastBuildDate><atom:link href="http://localhost:1313/porto_santo/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

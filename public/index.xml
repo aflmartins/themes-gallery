@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>fotos.aflm on photos. by aflm</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in fotos.aflm on photos. by aflm</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>merida&amp;sevilla</title>
+      <link>http://localhost:1313/meridasevilla/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/meridasevilla/</guid>
+        <media:content url="http://localhost:1313/meridasevilla/DSCF0999_hu_1eae837a1c64074b.JPG" type="image/jpeg"/>
+        <description>
+          &lt;img src=&quot;http://localhost:1313/meridasevilla/DSCF0999_hu_1eae837a1c64074b.JPG&quot; /&gt;
+          &lt;p&gt;&lt;no value&gt;&lt;/p&gt;
+        </description></item>
+    <item>
+      <title>porto santo</title>
+      <link>http://localhost:1313/porto_santo/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/porto_santo/</guid>
+        <media:content url="http://localhost:1313/porto_santo/DSCF0054%281%29_hu_321e04f708eabd06.JPG" type="image/jpeg"/>
+        <description>
+          &lt;img src=&quot;http://localhost:1313/porto_santo/DSCF0054(1)_hu_321e04f708eabd06.JPG&quot; /&gt;
+          &lt;p&gt;&lt;no value&gt;&lt;/p&gt;
+        </description></item>
+  </channel>
+</rss>

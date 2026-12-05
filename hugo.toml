@@ -1,0 +1,4 @@
+baseURL = 'https://photos.aflm.pt/'
+locale = 'en-us'
+title = 'photos. by aflm'
+theme = "hugo-gallery"
