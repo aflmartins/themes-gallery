@@ -1,3 +1,3 @@
 ---
-title: "fotos.aflm"
+title: "photos.aflm"
 ---
