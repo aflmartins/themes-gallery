@@ -2,3 +2,7 @@ baseURL = 'https://photos.aflm.pt/'
 locale = 'en-us'
 title = 'photos. by aflm'
 theme = "hugo-gallery"
+[params]
+  [params.socialIcons]
+    github = "https://github.com/aflmartins"
+    email = "mailto:photos.aflm@aflm.pt"
